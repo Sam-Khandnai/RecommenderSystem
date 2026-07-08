@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# MLflow
+mlruns/
+RecommenderSystem/mlruns/
+
+# Data
+RecommenderSystem/data/
+
+# Trained models
+RecommenderSystem/models/
+RecommenderSystem/onnx/
+
+# EDA outputs
+RecommenderSystem/eda_outputs/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Environment
+.env
